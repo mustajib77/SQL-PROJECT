@@ -21,8 +21,6 @@ It includes two datasets – **Customers** and **Orders** – along with multipl
 - Sorting and limiting results using `ORDER BY` and `LIMIT`
 - Aggregations with `COUNT()`, `SUM()`, `AVG()`, `MIN()`, `MAX()`
 - Grouping with `GROUP BY` and filtering groups using `HAVING`
-- Table joins (`INNER JOIN`, `LEFT JOIN`)
-- Subqueries and nested queries
-- Window functions and ranking (if included)
+- joins 
 
 ---
