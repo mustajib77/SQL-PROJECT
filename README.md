@@ -11,7 +11,8 @@ It includes two datasets – **Customers** and **Orders** – along with multipl
 |------------|--------------|
 | `Customers (1).csv` | Contains customer details such as Customer ID, Name, Age, Gender, and Location. |
 | `Orders (1).csv` | Contains order-level data including Order ID, Customer ID, Product, Quantity, and Total Price. |
-| `Day – 30 – SQL – Project on SQL Only Questions.sql` | SQL script file containing all the project queries and solutions. |
+| `Books (1).csv`  | Book dataset for additional analysis: Book ID, Title, Genre, Price.|
+| `SQL – Project on SQL Only Questions.sql` | SQL script file containing all the project queries and solutions. |
 
 ---
 
